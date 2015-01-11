@@ -1,6 +1,7 @@
 #Welcome to the yii2-simple-cms wiki!
 
 ** yii2-simple-cms is still under development ** 
+
 ** to be released by end of January 2015 **
 
 #What is yii2 simple cms?
@@ -16,17 +17,17 @@ Yii2
 
 simple cms uses the following third party assets:
 
-yii\web\JqueryAsset
+    yii\web\JqueryAsset
 
-yii\jui\JuiAsset
+    yii\jui\JuiAsset
 
-yii\bootstrap\BootstrapAsset
+    yii\bootstrap\BootstrapAsset
 
-yii\bootstrap\BootstrapPluginAsset
+    yii\bootstrap\BootstrapPluginAsset
 
 ##Installation
 
-install using composer:
+installation is done by using composer. In you yii2 app root folder issue the following command on the console:
 ~~~
    php composer.phar require "schallschlucker/yii2-simple-cms": "dev-master"
 ~~~
@@ -39,7 +40,8 @@ Frontend provides
 the needed controllers to:
 - display page content
 - display documents
-- display a search form and a search result page 
+- display a search form and a search result page
+ 
 Widgets to:
 - render a navigation menu (extending yii\bootstrap\Nav widget)
 - render the navigation structure in different formats like a html list (ol or ul and li nodes), xml, json
