@@ -13,7 +13,10 @@ The extensions supports site structures in multiple languages for international 
 
 ##Requirements
 
-Yii2
+- Yii2
+- PHP >=5.4.0
+- yiisoft/yii2-bootstrap
+- yiisoft/yii2-swiftmailer
 
 simple cms uses the following third party assets:
 
