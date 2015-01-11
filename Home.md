@@ -1,7 +1,7 @@
 #Welcome to the yii2-simple-cms wiki!
 
 ** yii2-simple-cms is still under development ** 
-
+** you can always checkout the latest version from github, yet it might not have all promoted features yet **
 ** to be released by end of January 2015 **
 
 #What is yii2 simple cms?
