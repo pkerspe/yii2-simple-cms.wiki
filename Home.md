@@ -31,6 +31,9 @@ installation is done by using composer. In you yii2 app root folder issue the fo
 ~~~
    php composer.phar require "schallschlucker/yii2-simple-cms": "dev-master"
 ~~~
+Then run the migration tool to create the needed database structures
+
+    php yii migrate --migrationPath=@schallschlucker/simplecms/migrations
 ##Usage
 
 the extension is split into two modules:
