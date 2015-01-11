@@ -1,1 +1,91 @@
 Welcome to the yii2-simple-cms wiki!
+
+** yii2-simple-cms is still under development ** 
+** to be released by end of January 2015 **
+
+A basic yii2 content management module for easily creating and maintaining a page structure, including navigation widget, full text search, image and document management and a wysiwyg html editor for the content pages.
+
+Does NOT include an fine granulated access rights management, instead pages can only be set to three different states: visible, searchable/deeplinkable (not showing in navigation, yet could be found in search and accessed by direct links) and hidden.
+
+The extensions supports site structures in multiple languages for international sites.
+
+##Requirements
+
+Yii2
+
+simple cms uses the following third party assets:
+yii\web\JqueryAsset
+yii\jui\JuiAsset
+yii\bootstrap\BootstrapAsset
+yii\bootstrap\BootstrapPluginAsset
+
+##Installation
+
+install using composer:
+~~~
+   php composer.phar require "schallschlucker/yii2-simple-cms": "dev-master"
+~~~
+##Usage
+
+the extension is split into two modules:
+the frontend and the backend module.
+
+Frontend provides 
+the needed controllers to:
+- display page content
+- display documents
+- display a search form and a search result page 
+Widgets to:
+- render a navigation menu (extending yii\bootstrap\Nav widget)
+- render the navigation structure in different formats like a html list (ol or ul and li nodes), xml, json
+- render the search bar
+- render extended search form
+- render the search results list
+
+The backend provides administrative functions for maintaining the page tree structure (including drag and drop functionality, keyboard shortcuts and context menus for easy creation of new pages).
+
+Both modules can be deployed in the same application, but it is recommended to follow the frontend/backend approach to clearly separate the frontend (user view) from the administrative backend interface.
+
+~~~
+[php]
+'components' => [
+    ...
+    'simplecmsLanguageManager' => [
+        'class' => 'schallschlucker\simplecms\LanguageManager',
+        'languageIdMappings' => [
+	    '1' => [
+	        'code' => 'de', 
+		    'displaytext' => [
+			'de' => 'deutsch', 
+			'en' => 'german',
+		    ],
+		],
+	    '2' => [
+		'code' => 'en', 
+		'displaytext' => [
+	            'de' => 'englisch', 
+		    'en' => 'english',
+		],
+	    ],
+	    'en-US' => [
+	        'alias' => '2',
+	    ],
+	    'de-DE' => [
+	        'alias' => '1',
+	    ],
+	],
+    ],
+],
+'modules' => [
+    ...
+        'cms_backend' => [
+            'class' => 'schallschlucker\simplecms\Backend',
+	    'languageManager' => 'simplecmsLanguageManager'
+        ],
+	'cms' => [
+            'class' => 'schallschlucker\simplecms\Frontend',
+	    'languageManager' => 'simplecmsLanguageManager'
+        ],
+	    
+    ],
+~~~
