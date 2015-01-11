@@ -1,8 +1,9 @@
-Welcome to the yii2-simple-cms wiki!
+#Welcome to the yii2-simple-cms wiki!
 
 ** yii2-simple-cms is still under development ** 
 ** to be released by end of January 2015 **
 
+#What is yii2 simple cms?
 A basic yii2 content management module for easily creating and maintaining a page structure, including navigation widget, full text search, image and document management and a wysiwyg html editor for the content pages.
 
 Does NOT include an fine granulated access rights management, instead pages can only be set to three different states: visible, searchable/deeplinkable (not showing in navigation, yet could be found in search and accessed by direct links) and hidden.
@@ -14,9 +15,13 @@ The extensions supports site structures in multiple languages for international 
 Yii2
 
 simple cms uses the following third party assets:
+
 yii\web\JqueryAsset
+
 yii\jui\JuiAsset
+
 yii\bootstrap\BootstrapAsset
+
 yii\bootstrap\BootstrapPluginAsset
 
 ##Installation
