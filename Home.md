@@ -32,16 +32,16 @@ simple cms uses the following third party assets:
 
 installation is done by using composer. In you yii2 app root folder issue the following command on the console:
 ~~~
-   php composer.phar require "schallschlucker/yii2-simple-cms": "dev-master"
+   php composer.phar require "schallschlucker/yii2-simple-cms"
 ~~~
 or
 ~~~
-   composer require "schallschlucker/yii2-simple-cms": "dev-master"
+   composer require "schallschlucker/yii2-simple-cms"
 ~~~
 
 Then run the migration tool to create the needed database structures
 
-    php yii migrate --migrationPath=@schallschlucker/simplecms/migrations
+    php yii migrate/up --migrationPath=@schallschlucker/simplecms/migrations
 ##Usage
 
 the extension is split into two modules:
