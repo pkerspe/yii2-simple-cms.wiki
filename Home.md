@@ -71,27 +71,32 @@ Both modules can be deployed in the same application, but it is recommended to f
     'simplecmsLanguageManager' => [
         'class' => 'schallschlucker\simplecms\LanguageManager',
         'languageIdMappings' => [
-	    '1' => [
-	        'code' => 'de', 
-		    'displaytext' => [
-			'de' => 'deutsch', 
-			'en' => 'german',
-		    ],
+		'1' => [
+			'id' => 1,
+			'code' => 'de',
+			'displaytext' => [
+					'de' => 'deutsch',
+					'en' => 'german',
+					'pl' => 'niemiecki',
+					'tr' => 'alman',
+			],
 		],
-	    '2' => [
-		'code' => 'en', 
-		'displaytext' => [
-	            'de' => 'englisch', 
-		    'en' => 'english',
+		'de-DE' => [
+			'alias' => '1'
 		],
-	    ],
-	    'en-US' => [
-	        'alias' => '2',
-	    ],
-	    'de-DE' => [
-	        'alias' => '1',
-	    ],
-	],
+		'2' => [
+			'id' => 2,
+			'code' => 'en',
+			'displaytext' => [
+					'de' => 'englisch',
+					'en' => 'english',
+					'pl' => 'angielski',
+					'tr' => 'ingilizce',
+			],
+		],
+		'en-US' => [
+			'alias' => '2',
+		],
     ],
 ],
 'modules' => [
